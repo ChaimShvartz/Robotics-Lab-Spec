@@ -1,0 +1,24 @@
+{
+  "name": "robotics-lab-spec",
+  "version": "1.0.0",
+  "description": "The project creates a server that manages information systems for a robotics lab, including student and lab session management.\\ The application is written in JavaScript and utilizes an Express server along with databases for data storage.\\ - Session data is stored in Supabase, as the sessions follow a fixed schema.\\ - Student data is stored in MongoDB, as the records are dynamic and need to include all associated session IDs.\\",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ChaimShvartz/Robotics-Lab-Spec.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ChaimShvartz/Robotics-Lab-Spec/issues"
+  },
+  "homepage": "https://github.com/ChaimShvartz/Robotics-Lab-Spec#readme"
+}
